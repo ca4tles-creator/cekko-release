@@ -1,9 +1,9 @@
 {
- "versionCode": 160,
- "versionName": "3.5.87",
+ "versionCode": 161,
+ "versionName": "3.5.88",
  "apkUrl": "https://github.com/ca4tles-creator/cekko-release/releases/latest/download/Cekko.apk",
  "apkMirrors": [],
- "apkPath": "app-release/ekko-studio-android/Cekko-3.5.87.apk",
- "notes": "生图工作台修复（404 的根因是服务器新版把 image-studio 模块整个删了）：改走现在还活着的那条路——模型清单 + chat/completions 带 modalities 出图，生成的图存到服务器 images/cekko 目录，历史就是那个目录（换手机也在）。界面不变：模型 / 比例 / 张数 / 参考图（图生图实测可用）/ 生成 / 大图预览 / 保存分享删除。同时把首页「生图工作台」卡片的缩略图改成读这个目录",
- "size": 17476593
+ "apkPath": "app-release/ekko-studio-android/Cekko-3.5.88.apk",
+ "notes": "会话列表的运行状态改为服务器实时真值：多个会话同时运行时，列表里的「运行中」不再只看 5 分钟内的活动记录，而是按服务器推送的真实运行状态显示，几个在跑就亮几个；进会话时也直接以这个真值为准。",
+ "size": 17480689
 }
